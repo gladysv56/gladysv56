@@ -89,4 +89,4 @@ Find patterns behind successful video games to plan an online store's 2017 campa
 
 ---
 
-<p align="center"><i>Open to Data Scientist and Data Analyst roles in Chile and international remote/hybrid teams.</i></p>
+
