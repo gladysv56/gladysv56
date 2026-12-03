@@ -28,7 +28,7 @@ Todos los proyectos son individuales: hice yo la limpieza de datos, el análisis
 - Comparé Regresión Logística, Random Forest y LightGBM con pesos de clase y validación cruzada estratificada de 5 folds.
 
 **Recuperación de oro**
-- Verifiqué la fórmula de recuperación y depuré paradas de planta y registros sin medir.
+-  Verifiqué la fórmula de recuperación y eliminé registros sin medir y valores anómalos con concentración total en cero (paradas, mantenimiento o fallas de sensores), que podían sesgar el entrenamiento.
 - Construí variables por etapa del proceso y evalué con sMAPE ponderado.
 
 **Demanda de taxis**
